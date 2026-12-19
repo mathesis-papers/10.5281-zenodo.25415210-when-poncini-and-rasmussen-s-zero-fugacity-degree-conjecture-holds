@@ -1,0 +1,17 @@
+n=2: degree 2, conjectured 2
+n=3: degree 3, conjectured 3
+n=4: degree 6, conjectured 6
+n=5: degree 9, conjectured 9
+n=6: degree 18, conjectured 18
+n=7: degree 27, conjectured 27
+n=8: degree 54, conjectured 54
+n=9: degree 57, conjectured 81
+n=10: degree 162, conjectured 162
+n=11: degree 243, conjectured 243
+n=12: degree 342, conjectured 486
+n=13: degree 729, conjectured 729
+n=14: degree 1458, conjectured 1458
+n=15: degree 691, conjectured 2187
+n=16: degree 4374, conjectured 4374
+n=17: degree 6561, conjectured 6561
+n=18: degree 6498, conjectured 13122

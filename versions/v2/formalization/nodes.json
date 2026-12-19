@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:2:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "c61e9bbe3d61227859b1c0d85bf2434bee23a2db",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+      },
+      "lineage": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+      "scope": "in_scope",
+      "statement": "For each integer $n\\ge2$, let $m=\\lfloor(n-1)/2\\rfloor$, and put\n\\[\n c_k=2\\cos(k\\pi/n),\\quad 1\\le k\\le m,\\qquad\n S_n=\\left\\{\\sum_{k=1}^m a_kc_k:a_k\\in\\{-1,0,1\\}\\right\\}.\n\\]\nThe minimal polynomial of $H_n$ in $\\mathrm{TL}_n(0)$ is\n\\begin{equation}\n \\prod_{s\\in S_n}(X-s)^{\\epsilon_n},\\qquad\n \\epsilon_n=\\begin{cases}1&n\\text{ odd},\\\\2&n\\text{ even}.\\end{cases}\n\\end{equation}\nConsequently $d_n=\\epsilon_n|S_n|\\le F_n$, with equality precisely when\n$n$ is an odd prime, a positive power of two, or twice an odd prime.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:2:s2",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "c61e9bbe3d61227859b1c0d85bf2434bee23a2db",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+      },
+      "lineage": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+      "scope": "in_scope",
+      "statement": "The representation $\\rho$ is faithful.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c61e9bbe3d61227859b1c0d85bf2434bee23a2db",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+      },
+      "lineage": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+      "scope": "in_scope",
+      "statement": "Let $p$ be an odd prime divisor of $n$, $r=n/p$ and $t=\\lfloor(r-1)/2\\rfloor$.\nThen\n\\begin{equation}\n d_n\\le \\epsilon_n 3^{m-pt}(3^p-2^p)^t,\n\\end{equation}\nwith equality if and only if $n=2^a p^b$ for integers $a\\ge0$, $b\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "c61e9bbe3d61227859b1c0d85bf2434bee23a2db",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+      },
+      "lineage": "collected:poncini-rasmussen-2022-minpoly-degree-conjecture-b1:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+      "scope": "in_scope",
+      "statement": "The first failure occurs at $n=9$, where $d_9=57$. At widths $2$ through\n$10$ the degrees are respectively $2,3,6,9,18,27,54,57,162$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.",
+      "toolchain": null,
+      "version": 2,
+      "work": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1"
+    }
+  ]
+}

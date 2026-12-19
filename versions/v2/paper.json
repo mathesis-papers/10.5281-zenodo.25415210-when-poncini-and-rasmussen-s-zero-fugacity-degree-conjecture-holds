@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 80709,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "567f82cb6672d3b2d7566f6ade5dc690020380b38ed60fe0feb5f54a49f04bc2",
+      "sha256": "567f82cb6672d3b2d7566f6ade5dc690020380b38ed60fe0feb5f54a49f04bc2"
+    },
+    "source": {
+      "bytes": 15549,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "c11d1023c58a4acd402be154c26d907e1849b7fef99be653d71f2409b7b31b3f",
+      "sha256": "c11d1023c58a4acd402be154c26d907e1849b7fef99be653d71f2409b7b31b3f"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We resolve Poncini and Rasmussen's Conjecture B.1 (arXiv:2206.14462v2, Appendix B.1, p. 37, Eq. (B.13)) by extending the width-nine cancellation of Morin-Duchesne (2011, p. 9, after Eq. (10)) and the spectral count of Gainutdinov et al. (2015, p. 7, footnote 3) to a criterion for every width. The conjectured minimal-polynomial degree of the zero-fugacity Temperley–Lieb Hamiltonian holds exactly at odd primes, positive powers of two and twice odd primes. We determine the full minimal polynomial from distinct signed cosine sums. Grouping the sums by an odd prime divisor gives a sharp degree bound that is exact when this is the only odd prime divisor.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "c61e9bbe3d61227859b1c0d85bf2434bee23a2db",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 80709,
+      "sha256": "567f82cb6672d3b2d7566f6ade5dc690020380b38ed60fe0feb5f54a49f04bc2",
+      "url": "/api/v1/collected-papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-19T10:15:50.170564312Z",
+    "record": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1",
+    "repository_name": "10.5281-zenodo.25415210-when-poncini-and-rasmussen-s-zero-fugacity-degree-conjecture-holds",
+    "source": {
+      "bytes": 15549,
+      "sha256": "c11d1023c58a4acd402be154c26d907e1849b7fef99be653d71f2409b7b31b3f",
+      "url": "/api/v1/collected-papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1/files/source?version=2"
+    },
+    "title": "When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-19T10:15:50.170564312Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "poncini-rasmussen-2022-minpoly-degree-conjecture-b1"
+  }
+}

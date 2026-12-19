@@ -1,0 +1,304 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Temperley--Lieb Hamiltonian; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{When Poncini and Rasmussen's\\zero-fugacity degree conjecture holds\\[4pt]\large Extending the spectral results of Morin-Duchesne and Gainutdinov et al.}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We resolve Poncini and Rasmussen's Conjecture B.1 (arXiv:2206.14462v2, Appendix B.1, p.~37, Eq. (B.13)) by extending the width-nine cancellation of Morin-Duchesne (2011, p.~9, after Eq. (10)) and the spectral count of Gainutdinov et al. (2015, p.~7, footnote 3) to a criterion for every width. The conjectured minimal-polynomial degree of the zero-fugacity Temperley--Lieb Hamiltonian holds exactly at odd primes, positive powers of two and twice odd primes. We determine the full minimal polynomial from distinct signed cosine sums. Grouping the sums by an odd prime divisor gives a sharp degree bound that is exact when this is the only odd prime divisor.
+\end{abstract}
+
+\section{The degree conjecture}
+Let $\mathrm{TL}_n(0)$ be the complex algebra with basis the noncrossing
+pairings of $n$ upper and $n$ lower boundary points of a rectangle.
+Multiplication stacks diagrams and assigns zero to any product containing
+a closed loop. The unit joins corresponding upper and lower points.
+The generator $e_j$ pairs adjacent points $j,j+1$ on each row, leaving
+the other strands vertical. Put $H_n=-\sum_{j=1}^{n-1}e_j$ and let $d_n$
+be the degree of its monic minimal polynomial in the full algebra.
+Poncini and Rasmussen \cite[p.~37, Conjecture B.1]{PR} write
+``For $n\in\mathbb Z_{\ge2}$, we have'' and give the following formula in our notation.
+\begin{equation}\label{eq:posed}
+ d_n=F_n:=\tfrac12\left(3^{\lfloor(n+1)/2\rfloor}
+ +(-1)^n3^{\lfloor(n-1)/2\rfloor}\right).
+\end{equation}
+Their table gives agreement for $2\le n\le7$. We show that the first
+failure occurs at $n=9$ and classify all widths at which equality holds.
+
+Morin-Duchesne \cite[p.~9, following Eq.~(10), and Sect.~7]{MD} exhibited
+a cancellation at width nine and set accidental degeneracies aside in
+the selection rules. His free-fermion normal forms \cite[Sects.~3.2--3.3,
+pp.~17--19]{MD} explain the different Jordan structures at odd and even
+widths. Gainutdinov et al. \cite[Sect.~4.1, footnote~3, and Appendix~D]{GHNS}
+reported $57$ distinct Hamiltonian eigenvalues at width nine and
+diagonalizability at odd widths. By faithfulness (Lemma~2), their count
+already implies $d_9=57$, whereas $F_9=81$. We give a direct exterior-algebra
+proof of the full polynomial and count collisions by cyclotomic arithmetic.
+
+\begin{theorem}\label{thm:main}
+For each integer $n\ge2$, let $m=\lfloor(n-1)/2\rfloor$, and put
+\[
+ c_k=2\cos(k\pi/n),\quad 1\le k\le m,\qquad
+ S_n=\left\{\sum_{k=1}^m a_kc_k:a_k\in\{-1,0,1\}\right\}.
+\]
+The minimal polynomial of $H_n$ in $\mathrm{TL}_n(0)$ is
+\begin{equation}\label{eq:poly}
+ \prod_{s\in S_n}(X-s)^{\epsilon_n},\qquad
+ \epsilon_n=\begin{cases}1&n\text{ odd},\\2&n\text{ even}.\end{cases}
+\end{equation}
+Consequently $d_n=\epsilon_n|S_n|\le F_n$, with equality precisely when
+$n$ is an odd prime, a positive power of two, or twice an odd prime.
+\end{theorem}
+
+\section{The full-algebra minimal polynomial}
+Let $V=\mathbb C^2$ with ordered basis $v_0,v_1$. Define the cup
+$C:\mathbb C\to V\otimes V$ and cap $D:V\otimes V\to\mathbb C$ by
+their coefficient matrices
+\[
+ C=\begin{pmatrix}0&1\\ i&0\end{pmatrix},\qquad
+ D=\begin{pmatrix}0&-i\\1&0\end{pmatrix}.
+\]
+The cup has coefficients $C_{ab}$ and the cap takes $v_a\otimes v_b$ to
+$D_{ab}$. The two straightening identities are $CD=DC=I$, and
+$\sum_{a,b}D_{ab}C_{ab}=0$. Contracting tensors along the pairings thus
+gives an algebra map $\rho:\mathrm{TL}_n(0)\to\operatorname{End}(V^{\otimes n})$:
+straightening a strand uses a straightening identity, and each closed
+loop gives zero. The generator acts by the cup composed with the cap on
+sites $j,j+1$ and the identity elsewhere.
+
+\begin{lemma}
+The representation $\rho$ is faithful.
+\end{lemma}
+\begin{proof}
+Bend the lower endpoints of each diagram around the right side using the
+cup to identify $V^*$ with $V$. This is an invertible linear transformation
+from $\operatorname{End}(V^{\otimes n})$ to $V^{\otimes 2n}$ because $C$
+is invertible. The bent diagram is a noncrossing pairing of the ordered
+$2n$ points. Its tensor coefficient at a binary word $w$ is
+$\prod_{(a,b)} C_{w_a w_b}$, with each pair ordered $a<b$. This follows by
+removing innermost cups and using the straightening identities. This
+coefficient is nonzero precisely when the bits of each pair differ.
+The lexicographically least word in the support assigns $0$ to every
+left endpoint and $1$ to every right endpoint. The word determines the
+pairing: each right endpoint joins the last unmatched left endpoint,
+as required by noncrossing. Distinct diagrams have distinct least words.
+In any nonzero linear combination the least among the participating least
+words has nonzero coefficient. This gives linear independence and hence
+faithfulness.
+\end{proof}
+
+On the ordered span of $v_0\otimes v_1,v_1\otimes v_0$, the generator has
+matrix $\begin{pmatrix}-i&1\\1&i\end{pmatrix}$, and kills the two other
+basis vectors. With the Pauli convention $\sigma^z v_0=v_0$,
+$\sigma^z v_1=-v_1$, the Hamiltonian of \cite[Eq.~(1.1)]{GHNS} at $q=i$
+equals $-2\rho(H_n)$, so the eigenvalue counts coincide.
+Identify each binary word in $V^{\otimes n}$ with the
+exterior product of standard basis vectors of $\mathbb C^n$ at occupied
+sites (bits $1$), in increasing order. Then $\rho(-H_n)$ acts on the exterior
+algebra as the derivation induced by the tridiagonal matrix $M_n$ with
+first and last diagonal entries $i,-i$, interior diagonal entries zero,
+and all nearest off-diagonal entries $1$. Indeed the adjacent hopping
+has exterior sign $+1$ with one occupied site. Hopping vanishes with both
+sites occupied, and the local diagonal entries cancel because their sum
+is zero. Interior diagonal contributions cancel in the sum of generators.
+
+Let $U_j$ be the Chebyshev polynomial of the second kind, defined by
+$U_0(x)=1$, $U_1(x)=2x$ and $U_{j+1}(x)=2xU_j(x)-U_{j-1}(x)$.
+The characteristic polynomial for the same matrix with zero diagonal is $U_n(X/2)$ by expansion
+at the last row. The two boundary diagonal corrections in $XI-M_n$ are
+$-i$ and $i$. Their linear determinant terms cancel by reversal symmetry
+and their product contributes $U_{n-2}(X/2)$. Hence
+\[
+ \det(XI-M_n)=U_n(X/2)+U_{n-2}(X/2)=XU_{n-1}(X/2).
+\]
+Since $U_{n-1}(\cos\theta)=\sin(n\theta)/\sin\theta$ by the recurrence,
+the roots are zero and $2\cos(k\pi/n)$ for $1\le k<n$. For odd $n$ these
+are simple. For even $n$, zero has multiplicity two and its eigenspace
+has dimension one, since the first coordinate determines the second
+and then all others by the row recurrence. Thus for even $n$ the only
+nonsimple Jordan block of $M_n$ is of size two at zero.
+
+For a linear map $M$, the induced derivation on a wedge
+$u_1\wedge\cdots\wedge u_j$ is
+$\sum_{a=1}^j u_1\wedge\cdots\wedge Mu_a\wedge\cdots\wedge u_j$,
+and it vanishes on the scalar unit. The derivation on exterior products of
+the nonzero eigenvectors has
+eigenvalues given by subset sums. From a pair of modes $c_k,-c_k$, taking
+neither, one, or both gives the contributions $0,c_k,-c_k$. Every choice
+is possible. In odd width the extra zero mode changes no sum. In even
+width the exterior algebra of the zero block has zero action in degrees
+zero and two (its trace is zero), and the size-two nilpotent block in
+degree one. The exterior algebra of a direct sum is the tensor product
+of the exterior algebras, with the derivation given by the sum of the
+derivations on the factors. Hence each eigenvalue in $S_n$ occurs with
+a block of size two and none with a larger block. Negating the operator
+preserves the symmetric eigenvalue set and the block sizes. Faithfulness
+transfers the resulting minimal polynomial to $H_n$, proving \eqref{eq:poly}.
+
+\section{When are the signed sums distinct?}
+For even $n$, $F_n=2\cdot3^m$, and for odd $n$, $F_n=3^m$. Thus equality
+in \eqref{eq:posed} is equivalent to all $3^m$ sums being distinct.
+Set $z=e^{i\pi/n}$, a primitive $2n$th root of unity. A rational relation
+among the $c_k=z^k+z^{-k}$ gives a polynomial
+$P(X)=\sum_{k=1}^m b_k(X^{m+k}+X^{m-k})$ vanishing at $z$.
+Its degree is at most $2m$ and its coefficient at $X^m$ is zero.
+It is divisible by the cyclotomic polynomial $\Phi_{2n}$.
+For $n=2^a$ with $a\ge1$, $\Phi_{2n}(X)=X^n+1$ has degree greater than
+$2m=n-2$. For $n=p$ an odd prime, $\Phi_{2p}(X)=\sum_{j=0}^{p-1}(-X)^j$
+has degree $2m=p-1$ and nonzero middle coefficient. For $n=2p$ with $p$
+an odd prime, $\Phi_{4p}(X)=\sum_{j=0}^{p-1}(-X^2)^j$ has degree
+$2m=2p-2$ and nonzero middle coefficient, since $m=p-1$ is even.
+In all three cases divisibility forces $P=0$ and all $b_k=0$.
+The signed sums are distinct, including the empty sum for $n=2$.
+
+Every remaining width has an odd prime divisor $p$ with $r=n/p\ge3$.
+The geometric series identity gives $\sum_{j=0}^{p-1} z^{1+2rj}=0$.
+Adding the complex conjugate gives
+\begin{equation}\label{eq:relation}
+ \sum_{j=0}^{p-1}(z^{1+2rj}+z^{-(1+2rj)})=0.
+\end{equation}
+Folding exponents modulo $2n$ by sign and translation by $n$ expresses
+each term as $\pm c_k$ for $1\le k\le m$. Indeed, each exponent is $1$
+modulo $r$, so none is zero modulo $n$. For even $n$, $r$ is even and
+at least four, and $n/2$ is $r/2$ modulo $r$, so none is $n/2$ modulo $n$.
+Two different exponents cannot be equal modulo $n$, as this would give
+$2(j-j')\equiv0\pmod p$. They cannot be negatives modulo $n$, as this
+would give $2\equiv0\pmod r$. Thus the folded indices are distinct.
+Equation~\eqref{eq:relation} is a nonzero signed relation with coefficients
+in $\{-1,0,1\}$. Its sum equals the all-zero signed sum, so $|S_n|<3^m$.
+This completes the proof of Theorem~\ref{thm:main}.
+
+\section{Counting collisions}
+\begin{corollary}\label{cor:count}
+Let $p$ be an odd prime divisor of $n$, $r=n/p$ and $t=\lfloor(r-1)/2\rfloor$.
+Then
+\begin{equation}\label{eq:bound}
+ d_n\le \epsilon_n 3^{m-pt}(3^p-2^p)^t,
+\end{equation}
+with equality if and only if $n=2^a p^b$ for integers $a\ge0$, $b\ge1$.
+\end{corollary}
+\begin{proof}
+For each $1\le h\le t$, replace $1+2rj$ in \eqref{eq:relation} by
+$h+2rj$. The geometric sum still vanishes. Folding again gives $p$
+distinct indices, since $0<2h<r$ excludes a term at $n/2$ modulo $n$, a multiple of
+$n$ and opposite residues modulo $n$. Equal residues still force equal
+$j$. These blocks are disjoint because the indices of a block are
+congruent to $\pm h$ modulo $r$.
+
+Reverse coefficient signs where necessary so that each block relation
+has all entries $1$. On one block two vectors differing by a constant
+give the same sum. Each class under constant shifts has a unique
+representative with minimum $-1$, obtained by subtracting its minimum
+and then subtracting $1$. There are $3^p-2^p$ such vectors. This proves
+\eqref{eq:bound}, allowing three choices on each unused coordinate.
+
+Suppose $n=2^a p^b$. The $c_k$ span the real subfield of $\mathbb Q(z)$
+over $\mathbb Q$. Indeed, averaging powers of $z$ with their conjugates
+and folding gives a spanning set consisting of $1$ and the $c_k$.
+The sum of the $p$th roots of unity expresses $1$ in their span, since
+the nonidentity roots pair with their inverses and none equals $-1$.
+Writing $\varphi$ for Euler's totient, cyclotomic irreducibility gives
+$[\mathbb Q(z):\mathbb Q]=\varphi(2n)$. Complex conjugation has order
+two, so its fixed field has degree $\varphi(2n)/2=(n-r)/2$ over
+$\mathbb Q$. Hence the relation space has dimension
+$m-(n-r)/2=t$. Our $t$ disjoint relations form a basis, so two vectors
+give the same sum precisely when their difference consists of constant
+shifts on these blocks and is zero elsewhere.
+
+If another odd prime $q$ divides $n$, then $n/q\ge3$.
+Equation~\eqref{eq:relation} with $q$ in place of $p$ gives a vector
+of support size $q$ with sum zero. Every combination of the block
+relations has support size divisible by $p$. The new vector and the
+zero vector therefore represent different classes with equal sums,
+giving strict inequality.
+\end{proof}
+
+\section{Width nine and the first failures}
+\begin{corollary}\label{cor:table}
+The first failure occurs at $n=9$, where $d_9=57$. At widths $2$ through
+$10$ the degrees are respectively $2,3,6,9,18,27,54,57,162$.
+\end{corollary}
+\begin{proof}
+For $n=9$, \eqref{eq:relation} gives $c_1=c_2+c_4$ with $p=r=3$,
+the cancellation of Morin-Duchesne \cite[p.~9]{MD}. Corollary~3 gives
+$3(3^3-2^3)=57$. We spell out the count in this case.
+The numbers $c_2,c_3,c_4$ are rationally independent. To check this, multiply
+a relation by $z^4$. Modulo $\Phi_{18}(X)=X^6-X^3+1$, the polynomial
+$b_2(X^6+X^2)+b_3(X^7+X)+b_4(X^8+1)$ reduces to
+$b_2(X^3+X^2-1)+b_3X^4+b_4(X^5-X^2+1)$, which vanishes only when all
+three coefficients vanish. Distinct sums therefore correspond to triples
+$(a_1+a_2,a_3,a_1+a_4)$. The outside coordinates form the union of three
+translates of $\{-1,0,1\}^2$ by $(-1,-1),(0,0),(1,1)$. This union has
+$9+5+5=19$ points, since each consecutive square adds five points and
+the overlap of the two outer squares lies in the central square. The
+middle coordinate has three choices, giving $d_9=3\cdot19=57$. All other
+widths in the stated range are equality types of Theorem~\ref{thm:main}.
+\end{proof}
+By Theorem~1, the first formula failures are $9,12,15,18,20$. Signed sums can be counted
+exactly by accumulating residues of $X^k+X^{2n-k}$ modulo $\Phi_{2n}(X)$,
+using the minimal polynomial of $z$ to identify equal sums. The finite
+calculation in \texttt{spectral\_check.py} for widths $2$--$18$ gives, in
+particular, $d_{12}=342$, $d_{15}=691$ and $d_{18}=6498$. Independent diagram
+certificates for widths $2$--$10$ use integer Horner evaluation and modular
+rank. The coefficient lists give monic annihilators, and elimination of
+preceding powers modulo $1\,000\,003$ gives full column rank, implying
+independence over $\mathbb C$.
+
+For comparison, \cite[Sect.~5.1]{PRV} describes the even-width Jordan structure. Standard-module diagonalizability at real fugacity \cite[Theorem~1]{MDRS} concerns individual modules. Equation~\eqref{eq:poly} retains the full-algebra exponents.\par
+The Lean declaration
+\href{https://github.com/the-omega-institute/trureturing/blob/c61e9bbe3d61227859b1c0d85bf2434bee23a2db/D5/S3/StatisticalMechanics/VertexModels/PonciniRasmussenMinpolyRefutation.lean}{\texttt{PonciniRasmussenMinpolyRefutation.result}}
+refutes the universal claim \eqref{eq:posed} by a degree-$57$ annihilator,
+which proves $d_9\le57$.
+The general minimal-polynomial formula, equality classification, Corollary~3 and exact
+width-nine degree follow from the written proofs above. Conjectures B.2--B.4
+of \cite{PR} involve a different Hamiltonian or generic fugacity.
+Conjecture C.12 concerns the eight-vertex transfer expansion.
+
+\begin{thebibliography}{9}
+\bibitem{MD} A. Morin-Duchesne, \emph{A proof of selection rules for critical
+dense polymers}, J. Phys. A 44 (2011), 495003.
+\href{https://doi.org/10.1088/1751-8113/44/49/495003}{doi:10.1088/1751-8113/44/49/495003},
+\href{https://arxiv.org/abs/1109.6397v1}{arXiv:1109.6397v1}.
+\bibitem{GHNS} A. M. Gainutdinov, W. Hao, R. I. Nepomechie, and A. J. Sommese,
+\emph{Counting solutions of the Bethe equations of the quantum group
+invariant open XXZ chain at roots of unity}, J. Phys. A 48 (2015), 494003.
+\href{https://doi.org/10.1088/1751-8113/48/49/494003}{doi:10.1088/1751-8113/48/49/494003},
+\href{https://arxiv.org/abs/1505.02104v3}{arXiv:1505.02104v3}.
+\bibitem{PRV} P. A. Pearce, J. Rasmussen, and A. Vittorini-Orgeas,
+\emph{Yang--Baxter integrable dimers on a strip}, J. Stat. Mech. (2020), 013107.
+\href{https://doi.org/10.1088/1742-5468/ab54bd}{doi:10.1088/1742-5468/ab54bd},
+\href{https://arxiv.org/abs/1907.07610v2}{arXiv:1907.07610v2}.
+\bibitem{PR} X. Poncini and J. Rasmussen, \emph{Integrability of planar-algebraic
+models}, J. Stat. Mech. (2023), 073101.
+\href{https://doi.org/10.1088/1742-5468/acdce7}{doi:10.1088/1742-5468/acdce7},
+\href{https://arxiv.org/abs/2206.14462v2}{arXiv:2206.14462v2}.
+\bibitem{MDRS} A. Morin-Duchesne, J. Rasmussen, P. Ruelle, and Y. Saint-Aubin,
+\emph{On the reality of spectra of $U_q(sl_2)$-invariant XXZ Hamiltonians},
+J. Stat. Mech. (2016), 053105.
+\href{https://doi.org/10.1088/1742-5468/2016/05/053105}{doi:10.1088/1742-5468/2016/05/053105}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

@@ -1,0 +1,9 @@
+n=2: 2 diagrams, integer annihilator degree 2, rank of first 2 powers modulo 1000003 = 2
+n=3: 5 diagrams, integer annihilator degree 3, rank of first 3 powers modulo 1000003 = 3
+n=4: 14 diagrams, integer annihilator degree 6, rank of first 6 powers modulo 1000003 = 6
+n=5: 42 diagrams, integer annihilator degree 9, rank of first 9 powers modulo 1000003 = 9
+n=6: 132 diagrams, integer annihilator degree 18, rank of first 18 powers modulo 1000003 = 18
+n=7: 429 diagrams, integer annihilator degree 27, rank of first 27 powers modulo 1000003 = 27
+n=8: 1430 diagrams, integer annihilator degree 54, rank of first 54 powers modulo 1000003 = 54
+n=9: 4862 diagrams, integer annihilator degree 57, rank of first 57 powers modulo 1000003 = 57
+n=10: 16796 diagrams, integer annihilator degree 162, rank of first 162 powers modulo 1000003 = 162
