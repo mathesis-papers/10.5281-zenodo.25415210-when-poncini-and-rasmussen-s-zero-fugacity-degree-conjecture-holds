@@ -5,13 +5,15 @@
 We resolve Poncini and Rasmussen's Conjecture B.1 (arXiv:2206.14462v2, Appendix B.1, p. 37, Eq. (B.13)) by extending the width-nine cancellation of Morin-Duchesne (2011, p. 9, after Eq. (10)) and the spectral count of Gainutdinov et al. (2015, p. 7, footnote 3) to a criterion for every width. The conjectured minimal-polynomial degree of the zero-fugacity Temperley–Lieb Hamiltonian holds exactly at odd primes, positive powers of two and twice odd primes. We determine the full minimal polynomial from distinct signed cosine sums. Grouping the sums by an odd prime divisor gives a sharp degree bound that is exact when this is the only odd prime divisor.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25415211](https://doi.org/10.5281/zenodo.25415211)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25415210](https://doi.org/10.5281/zenodo.25415210)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [poncini-rasmussen-2022-minpoly-degree-conjecture-b1](https://mathesis-omega-research.apps.chrono-ai.fun/papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/poncini-rasmussen-2022-minpoly-degree-conjecture-b1?version=2
+Haobo Ma, Wenlin Zhang (2026). When Poncini and Rasmussen's zero-fugacity degree conjecture holds. Extending the spectral results of Morin-Duchesne and Gainutdinov et al.. Mathesis, version 2. https://doi.org/10.5281/zenodo.25415211
 
 ## Statement progress
 
